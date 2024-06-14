@@ -34,3 +34,9 @@ let song_title_corrections = {
 ```
 - Artists are stored in lowercase to ensure any capitalistion changes do not affect album/track corrections.
 - As previously mentioned, tracks and albums are not currently differentiated - meaning an album and a track of the same name will share the same capitalisation
+
+---
+
+## How can i submit corrections?
+
+Corrections can be submitted in [this issue thread](https://github.com/katelyynn/bleh/issues/9).
