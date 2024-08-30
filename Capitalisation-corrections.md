@@ -1,6 +1,6 @@
 bleh internally stores corrections for artists, albums, and track titles. This differs to the corrections system Last.fm also has integrated in a few ways:
 - While Last.fm's artist capitalisation corrections display in some places, they are very inconsistent - often alternating between the two (eg. glaive / Glaive can be seen next to eachother). **bleh corrections apply consistently.** (where implemented, almost everywhere)
-- Last.fm's capitalisation corrections also take a... *long time* to be looked at and take effect, whereas once a correction is merged into bleh **it will take affect immediately.**
+- Last.fm's capitalisation corrections also take a... *long time* to be looked at and take effect, whereas once a correction is merged into bleh **it will apply immediately.**
 
 ---
 
