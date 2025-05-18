@@ -8,7 +8,7 @@ To begin translating, you need to make a "fork" of bleh onto your own profile so
 
 ![image](https://github.com/user-attachments/assets/5bd2a7ee-b0fb-4cf1-b6ad-a8f02b9f4a91)
 
-If you already have a code editor installed and are familiar with the process of making new feature branches, committing changes, etc. then you can find instructions [here on seeing live changes](https://github.com/katelyynn/bleh#development) then skip [further down this wiki](https://github.com/katelyynn/bleh/wiki/Translations/#adding-a-new-language). Otherwise, the instructions below are much simpler:
+If you already have a code editor installed and are familiar with the process of making new feature branches, committing changes, etc. then you can find instructions [here on seeing live changes](https://github.com/katelyynn/bleh#development) then skip [further down this wiki](#adding-a-new-language). Otherwise, the instructions below are much simpler:
 
 #### Make a new branch
 You can name this branch whatever, you just need it to make your own changes and submit them later.
