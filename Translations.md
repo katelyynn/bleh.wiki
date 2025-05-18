@@ -2,15 +2,6 @@ Translations in bleh take advantage of Last.fm's in-built language selection. Cu
 
 To view current languages translated in some form, [head to this link ◊](https://last.fm/bleh?tab=text)
 
-## How do I translate?
-
-Translations require a few prerequisites, which this wiki will help you with to a degree:
-- A clone of this bleh project to your own profile
-- A code editor
-
-The rest is optional:
-- Setting up a bleh development environment to see changes live
-
 ### Clone this project
 
 To begin, you need to make a "fork" of bleh onto your own profile so you can make changes.
