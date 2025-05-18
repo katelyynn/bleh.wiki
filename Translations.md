@@ -4,7 +4,7 @@ To view current languages translated in some form, [head to this link ◊](https
 
 ### Clone this project
 
-To begin, you need to make a "fork" of bleh onto your own profile so you can make changes.
+To begin translating, you need to make a "fork" of bleh onto your own profile so you can make changes.
 
 ![image](https://github.com/user-attachments/assets/5bd2a7ee-b0fb-4cf1-b6ad-a8f02b9f4a91)
 
