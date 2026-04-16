@@ -56,12 +56,12 @@ ja: {
 
 #### Updating translations for a pre-existing or new language
 
-Translations are stored in the `trans` object. You can see the previously mentioned language codes for each entry. For example, if you wanted to add a german translation to this you would add the following line (along with a comma):
+Translations are stored in the `trans` object. You can see the previously mentioned language codes for each entry. For example, if you wanted to add a german translation to this you would add the following line **(along with a comma on the previous and new line)**:
 ```diff
 profile: {
 -    en: 'Profile'
 +    en: 'Profile',
-+    de: 'Profil'
++    de: 'Profil',
 }
 ```
 
