@@ -22,7 +22,7 @@ You can now open a simple code editor in your web browser, by hitting the `<>` b
 
 ![image](https://github.com/user-attachments/assets/9c1dcee4-7c6f-42f5-a633-ebbe7b59e8a4)
 
-Once it finishes loading, you should be met with a file list on the left. From here, you can navigate folder by folder `fm` > `src` > `build` then double-click `trans.js`. If done correctly, the file should open as a new tab with a bunch of code.
+Once it finishes loading, you should be met with a file list on the left. From here, you can navigate folder by folder `fm` > `src` > `build` then double-click `trans.ts` (important, **ts** not js). If done correctly, the file should open as a new tab with a bunch of code.
 
 #### Adding a new language
 If you are adding a new language that **is supported by Last.fm** but not by bleh, you should reference the `lang_info` object at the very top of the file, it looks something like this:
