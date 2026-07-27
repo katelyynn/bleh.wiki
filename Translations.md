@@ -4,7 +4,7 @@ To view current languages translated in some form, [head to this link ↗](https
 
 ### Translation notes
 - Please avoid assuming the gender of the reader if possible, not everybody goes by he/him
-- If translating for Português, stick to the Brazilian variant for consistency
+- If translating for português, stick to the Brazilian variant for consistency
 - Leave comments if you aren't fully confident with your translation, someone else can help sometime
 - Message me in the [bleh Discord](https://discord.gg/xU9KxGQpVw) if you need any context or guidance (note I won't be able to translate for you, I can help with decisions though)
 
@@ -40,14 +40,14 @@ Here is each language code:
 | ---- | ---- |
 | English | `en` |
 | Deutsch | `de` |
-| Español | `es` |
-| Français | `fr` |
-| Italiano | `it` |
+| español | `es` |
+| français | `fr` |
+| italiano | `it` |
 | 日本語 | `ja` |
-| Polski | `pl` |
-| Português | `pt` |
-| Русский | `ru` |
-| Svenska | `sv` |
+| polski | `pl` |
+| português brasileiro | `pt` |
+| русский | `ru` |
+| svenska | `sv` |
 | Türkçe | `tr` |
 | 简体中文 | `zh` |
 
