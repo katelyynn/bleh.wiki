@@ -2,6 +2,12 @@ Translations in bleh take advantage of Last.fm's in-built language selection. Cu
 
 To view current languages translated in some form, [head to this link ↗](https://last.fm/bleh?tab=text)
 
+### Translation notes
+- Please avoid assuming the gender of the reader if possible, not everybody goes by he/him
+- If translating for Português, stick to the Brazilian variant for consistency
+- Leave comments if you aren't fully confident with your translation, someone else can help sometime
+- Message me in the [bleh Discord](https://discord.gg/xU9KxGQpVw) if you need any context or guidance (note I won't be able to translate for you, I can help with decisions though)
+
 ### Clone this project
 
 To begin translating, you need to make a "fork" of bleh onto your own profile so you can make changes.
