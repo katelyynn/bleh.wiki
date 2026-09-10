@@ -3,6 +3,7 @@ Translations in bleh take advantage of Last.fm's in-built language selection. Cu
 To view current languages translated in some form, [head to this link ↗](https://last.fm/bleh?tab=text)
 
 ### Translation notes
+- Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. Do not use AI. thanks :3 
 - Please avoid assuming the gender of the reader if possible, not everybody goes by he/him
 - If translating for português, stick to the Brazilian variant for consistency
 - Leave comments if you aren't fully confident with your translation, someone else can help sometime
